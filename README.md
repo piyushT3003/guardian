@@ -1,3 +1,11 @@
+<!-- banner -->
+<a href="https://guardian-amber.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/banner-light.svg" />
+    <img src="./.github/assets/banner.svg" width="100%" alt="Project banner" />
+  </picture>
+</a>
+
 <div align="center">
 
 <img src="web/public/guardian.svg" alt="Guardian logo" width="84" />
